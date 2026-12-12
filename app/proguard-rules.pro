@@ -1,0 +1,11 @@
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
+
+-keep class androidx.media3.extractor.mkv.MatroskaExtractor { *; }
+-keep class androidx.media3.extractor.mp4.Mp4Extractor { *; }
+-keep class androidx.media3.extractor.mp3.Mp3Extractor { *; }
+-keep class androidx.media3.extractor.ts.TsExtractor { *; }
+-keep class androidx.media3.extractor.ogg.OggExtractor { *; }
+-keep class androidx.media3.extractor.flv.FlvExtractor { *; }
+-keep class androidx.media3.extractor.text.** { *; }
