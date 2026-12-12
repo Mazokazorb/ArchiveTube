@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Dark Slate Background -->
+    <path
+        android:fillColor="#12161D"
+        android:pathData="M0,0 H320 V180 H0 Z" />
+    <path
+        android:fillColor="#1A202B"
+        android:pathData="M0,140 L320,115 L320,180 L0,180 Z" />
+
+    <!-- Archive Temple Logo on Left -->
+    <path
+        android:fillColor="#F1F3F5"
+        android:pathData="M80,45 L118,62 L42,62 Z" />
+    <path
+        android:fillColor="#F1F3F5"
+        android:pathData="M42,65 H118 V70 H42 Z" />
+    <path
+        android:fillColor="#F1F3F5"
+        android:pathData="M48,73 H56 V110 H48 Z" />
+    <path
+        android:fillColor="#F1F3F5"
+        android:pathData="M66,73 H74 V110 H66 Z" />
+    <path
+        android:fillColor="#F1F3F5"
+        android:pathData="M86,73 H94 V110 H86 Z" />
+    <path
+        android:fillColor="#F1F3F5"
+        android:pathData="M104,73 H112 V110 H104 Z" />
+    <path
+        android:fillColor="#F1F3F5"
+        android:pathData="M39,113 H121 V118 H39 Z" />
+    <path
+        android:fillColor="#9AA4B2"
+        android:pathData="M35,121 H125 V126 H35 Z" />
+
+    <!-- Accent Play Badge -->
+    <path
+        android:fillColor="#3EA6FF"
+        android:pathData="M148,70 L178,90 L148,110 Z" />
+
+    <!-- Stylized Bar Accent -->
+    <path
+        android:fillColor="#3EA6FF"
+        android:pathData="M196,76 H280 V84 H196 Z" />
+    <path
+        android:fillColor="#F1F3F5"
+        android:pathData="M196,92 H260 V98 H196 Z" />
+    <path
+        android:fillColor="#9AA4B2"
+        android:pathData="M196,104 H240 V109 H196 Z" />
+</vector>
